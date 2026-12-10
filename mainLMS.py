@@ -1,9 +1,3 @@
-import scipy.signal
-import numpy
-import matplotlib
-
-# File to experiment on
-
 """LMS adaptive line enhancer: ensemble-averaged learning curves.
 
 x[n] = s[n] + i[n],  s = white Gaussian noise,  i = sinusoid (random phase per run)
