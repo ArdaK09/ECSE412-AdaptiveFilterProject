@@ -1,4 +1,4 @@
-# ECSE412-AdaptiveFilterProject
+# ECSE512-AdaptiveFilterProject
 
 ## Opening/Running the **Python** Notebook
 
